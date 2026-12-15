@@ -1,0 +1,10 @@
+{
+  "providers": {
+    "claude": { "label": "Claude", "env": "ANTHROPIC_API_KEY", "model": "claude-opus-5-5" },
+    "gpt": { "label": "GPT", "env": "OPENAI_API_KEY", "model": "gpt-6.2-astra" },
+    "gemini": { "label": "Gemini", "env": "GEMINI_API_KEY", "model": "gemini-flash-latest" },
+    "grok": { "label": "Grok", "env": "XAI_API_KEY", "model": "grok-4.7" }
+  },
+  "suggest": { "min": 1, "max": 5 },
+  "maxTokens": 16000
+}

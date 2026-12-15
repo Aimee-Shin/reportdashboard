@@ -1,0 +1,1 @@
+{ "host": "127.0.0.1", "port": 8765, "trackImpressions": 100, "trackReportRate": 0.05, "trackEarlyImpressions": 30, "abControlRatio": 0.2, "abMaxConcurrent": 10, "abSevereReason": "불쾌한 질문 내용", "abSevereShare": 0.3, "abAlpha": 0.05 }

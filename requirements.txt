@@ -1,0 +1,15 @@
+# 신고현황 대시보드 Python 패키지
+# 필수 패키지 (대시보드 실행에 반드시 필요)
+duckdb==2.0.0
+polars==1.40.1
+numpy>=2.4.4
+pyarrow>=20.0.0
+
+# 선택 패키지 (LLM 문장 추천 기능을 사용할 때만 필요)
+anthropic==2.10.0
+openai==3.55.1
+google-genai>=2.7.0
+xai-sdk==1.21.0
+grpcio==1.80.0
+httpx2==2.16.2
+pydantic>=2.13.4

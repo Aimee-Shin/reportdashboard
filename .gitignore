@@ -1,0 +1,19 @@
+# Local-only large DB (pre-aggregated JSON files are in docs/)
+activity.duckdb
+*.duckdb
+*.duckdb.wal
+
+# Secrets & local runtime state
+.env
+.env.tmp
+settings.json
+tracking.json
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
